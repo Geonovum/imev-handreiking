@@ -3,9 +3,9 @@ var respecConfig =
 {
   title: "leegdocument",
   shortName: "leegdocument",
-  pubDomain: "geen",
+  pubDomain: "imev",
   specStatus: "wv",
-  specType: "AL",
+  specType: "PR",
   license: "cc-by",
   publishDate: "2026-12-15",
   github: "https://github.com/geonovum/leegdocument/",
